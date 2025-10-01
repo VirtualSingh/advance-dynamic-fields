@@ -1,0 +1,81 @@
+/* filepath: c:\Users\E87304\Desktop\AIRA\componentLibrary\src\app\select\select.scss */
+.search-container {
+  padding: 8px 16px;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 8px;
+}
+
+.search-field {
+  width: 100%;
+  font-size: 14px;
+  
+  .mat-mdc-form-field-wrapper {
+    padding-bottom: 0;
+  }
+  
+  .mat-mdc-text-field-wrapper {
+    min-height: 40px;
+  }
+}
+
+// Prevent the search input from closing the dropdown
+.search-container input {
+  pointer-events: auto;
+}
+
+// Style for the clear button
+button[matSuffix] {
+  opacity: 0.6;
+  
+  &:hover {
+    opacity: 1;
+  }
+}
+
+// Custom trigger styles
+.selected-value-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 24px;
+}
+
+.selected-value-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+.inline-clear-button {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  padding: 0 !important;
+  margin: 0 8px 0 !important;
+  flex-shrink: 0;
+  opacity: 0.6;
+  
+  .mat-icon {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+  }
+  
+  &:hover {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.04);
+  }
+  
+  &:disabled {
+    opacity: 0.3;
+  }
+}
+
+// // Ensure the dropdown arrow is positioned correctly
+// ::ng-deep .mat-mdc-select-arrow-wrapper {
+//   transform: translateY(-50%);
+// }

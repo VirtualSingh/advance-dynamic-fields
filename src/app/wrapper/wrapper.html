@@ -1,0 +1,13 @@
+<form [formGroup]="formGroup">
+  <app-select 
+    formControlName="country"
+    [options]="countries"
+    optionLabel="label"
+    optionValue="value"
+    [showClear]="true"
+    [filter]="true"
+    filterBy="label"
+    fieldName="Country"
+    placeholder="Select a Country">
+  </app-select>
+</form>
